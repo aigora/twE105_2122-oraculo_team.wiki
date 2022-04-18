@@ -1,0 +1,1 @@
+Los objetivos principales que persigue nuestro proyecto son: Desarrollar de manera práctica, mediante un Scape Room, los conceptos aprendidos en clase. Aprender a enfrentarnos a los problemas que nos plantee la programación y lograr resolverlos grácias a la cooperación del equipo. Lograr que funcione y que resulte lúdico el Scape Room.
