@@ -26,28 +26,28 @@ Comienza el escape room, te saldrá un poco de historia y dependiendo del nivel 
 
 ![INTRODUCCIÓN PRIMER MINIJUEGO 7](https://user-images.githubusercontent.com/61228392/170583442-075b4008-031c-4506-9bc0-5f1a1cbd6eb9.PNG)
 
-Continua la historia si ganas el minijuego
+Continua la historia si ganas el minijuego.
 
 ![CONTINUA LA HISTORIA 8](https://user-images.githubusercontent.com/61228392/170583616-92c049a7-6b67-4a9a-b2ac-d67b3ec7154d.PNG)
 
-Aparece el segundo minijuego
+Aparece el segundo minijuego, que será un tres en raya.
 
 ![SEGUNDO MINIJUEGO 9](https://user-images.githubusercontent.com/61228392/170583736-14ef9d29-29a7-4c36-ba9d-1cb43ae28022.PNG)
 
-Y si ganas sigues con el escape room
+Y si ganas sigues con el escape room.
 
 ![CONTINUA LA HISTORIA 10](https://user-images.githubusercontent.com/61228392/170583814-5c4cabc1-19ca-449b-baa8-ddee58b8fd5b.PNG)
 
-Último minijuego
+Último minijuego, que sera el ahorcado.
 
 ![AHORCADO 12](https://user-images.githubusercontent.com/61228392/170583899-8634be72-19f5-481e-a455-e9adf2e9e96a.PNG)
 
 ![SALVAS A MARCOS 13](https://user-images.githubusercontent.com/61228392/170584341-21c0f5c5-891a-4633-84dd-7f886e35578a.PNG)
 
-Si superas todos estos minijuegos, que solo aparecerán juntos en el nivel difícil, te aparecerá la adivina
+Si superas todos estos minijuegos, que solo aparecerán juntos en el nivel difícil, te aparecerá la adivina.
 
 ![ADIVINANZA FINAL 13](https://user-images.githubusercontent.com/61228392/170584148-3eeffec8-a565-41da-9a14-4c8aed16e07c.PNG)
 
-Y por último la solución final explicada
+Y por último la solución final explicada.
 
 ![SOLUCIÓN 14](https://user-images.githubusercontent.com/61228392/170584510-b01ce916-9e8e-4e75-ba18-39bd30be74a2.PNG)
