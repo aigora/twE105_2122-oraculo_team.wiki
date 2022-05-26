@@ -51,3 +51,7 @@ Si superas todos estos minijuegos, que solo aparecerán juntos en el nivel difí
 Y por último la solución final explicada.
 
 ![SOLUCIÓN 14](https://user-images.githubusercontent.com/61228392/170584510-b01ce916-9e8e-4e75-ba18-39bd30be74a2.PNG)
+
+DIAGRAMA DE FLUJO
+
+![DIAGRAMA DEL ESCAPEROOM - Diagrama de posesión de cuentas](https://user-images.githubusercontent.com/61050047/170591030-951ca4f0-99c6-4dda-9ccf-b219eb2c42ff.jpeg)
